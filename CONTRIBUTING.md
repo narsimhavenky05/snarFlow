@@ -29,4 +29,4 @@ node --test test/core.test.mjs
 
 Before opening a PR, run the whole suite with `npm test`. CI runs the same command on Node 22 and 24, as defined in [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
-A successful run ends with `# fail 0` and exits with status 0. A failing run prints the failing test and exits with a non-zero status. No global packages are needed.
+A successful run shows `# fail 0` in the TAP summary at the end of the output and exits with status 0. A failing run prints the failing test and exits with a non-zero status. No global packages are needed.
