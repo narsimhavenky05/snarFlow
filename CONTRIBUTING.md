@@ -12,3 +12,21 @@
 - Advanced: architecture proposals, scalability, security and integration design.
 
 No credentials, copied proprietary code, spam PRs, or changes solely to inflate activity. You must understand and be able to explain contributed code, including AI-assisted code. Keep discussions professional and inclusive. Report vulnerabilities privately as described in SECURITY.md.
+
+## Testing locally
+
+From the repository root, check your Node version (22 or newer):
+
+```sh
+node --version
+```
+
+While iterating on one test, run just that file:
+
+```sh
+node --test test/core.test.mjs
+```
+
+Before opening a PR, run the whole suite with `npm test`. CI runs the same command on Node 22 and 24, as defined in [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
+
+A successful run ends with `# fail 0` and exits with status 0. A failing run prints the failing test and exits with a non-zero status. No global packages are needed.
